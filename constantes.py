@@ -1,0 +1,3 @@
+BRAZILIAN_STATES = ["SP", "RJ", "RS"]
+
+print (BRAZILIAN_STATES)
